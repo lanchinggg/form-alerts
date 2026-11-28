@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>隱私權政策｜表單通知 for LINE</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="./"><img src="icon.svg" alt="">表單通知 for LINE</a><nav><a href="terms.html">使用條款</a><a href="support.html">客服</a></nav></div></header>
+
+<main class="doc">
+  <div class="wrap narrow">
+    <h1>隱私權政策</h1>
+    <p class="meta">生效日期：2026 年 11 月 28 日</p>
+
+    <p>「表單通知 for LINE」（以下稱「本外掛」）由藍晴（以下稱「我們」）開發，是一個 Google 表單外掛程式：當有人送出你的 Google 表單時，把回覆內容傳到你指定的 LINE 帳號或群組。這份政策說明本外掛會用到哪些資料、怎麼用、存在哪裡。</p>
+
+    <h2>重點摘要</h2>
+    <ul>
+      <li>本外掛只在你自己的 Google 帳號裡執行，<strong>我們沒有任何伺服器，也收不到你的表單內容</strong>。</li>
+      <li>表單回覆只會傳給你自己設定的 LINE 官方帳號，用來發通知，不做其他用途。</li>
+      <li>我們不販售、不出租、不分享任何使用者資料，也不用來投放廣告或訓練 AI 模型。</li>
+    </ul>
+
+    <h2>1. 本外掛會存取的 Google 資料</h2>
+    <div class="scroll-x"><table>
+      <tr><th>權限</th><th>用途</th></tr>
+      <tr><td>查看及管理已安裝這個外掛的表單<br><code>forms.currentonly</code></td><td>只限你開啟外掛的那份表單：讀取表單名稱、題目、送出的回覆與填答者 Email（表單有收集時），用來組成通知訊息；建立「表單送出時」的觸發條件。</td></tr>
+      <tr><td>在 Google 應用程式中顯示第三方網頁內容<br><code>script.container.ui</code></td><td>在表單編輯畫面右側顯示設定側欄。</td></tr>
+      <tr><td>連線至外部服務<br><code>script.external_request</code></td><td>呼叫 LINE Messaging API 傳送通知；呼叫 Gumroad 驗證付費版授權碼。</td></tr>
+      <tr><td>允許這個應用程式在你不在時執行<br><code>script.scriptapp</code></td><td>建立觸發條件，讓有人送出表單時自動傳通知。</td></tr>
+    </table></div>
+    <p>本外掛不會存取你的 Gmail、Google 雲端硬碟中的其他檔案或其他表單。</p>
+
+    <h2>2. 資料存在哪裡</h2>
+    <ul>
+      <li><strong>你的設定</strong>（LINE Channel access token、收件人 ID、訊息格式選項、條件通知設定）：存在你 Google 帳號中這個外掛專用的使用者屬性（Apps Script User Properties）。只有你的帳號讀得到，同一份表單的其他協作者也看不到。</li>
+      <li><strong>使用量統計</strong>：每份表單每月通知了幾則，以及最近一次傳送失敗的錯誤訊息，同樣存在上述使用者屬性，用來顯示額度與排除問題。</li>
+      <li><strong>付費版授權碼</strong>：授權碼、購買時的 Email 與最近一次驗證結果，存在上述使用者屬性。</li>
+      <li><strong>表單回覆本身</strong>：本外掛不另外儲存。回覆仍然只存在你的 Google 表單裡。</li>
+    </ul>
+
+    <h2>3. 資料會傳給誰</h2>
+    <ul>
+      <li><strong>LINE（LY Corporation）</strong>：每次有人送出表單，本外掛會把整理好的回覆文字，透過你提供的 token，傳到你指定的 LINE 帳號或群組。這些訊息受 LINE 的隱私權政策規範。</li>
+      <li><strong>Gumroad</strong>：只有在你使用付費版時，本外掛會把授權碼與商品編號傳給 Gumroad 驗證是否有效，不會傳送任何表單內容。</li>
+    </ul>
+    <p>除此之外，資料不會傳給任何人，包括我們。</p>
+
+    <h2>4. Google 使用者資料政策</h2>
+    <p>本外掛使用及傳輸從 Google API 取得的資訊時，會遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>，包含其中的 Limited Use（有限使用）規定。從 Google 取得的資料只用來提供本外掛面向使用者的功能（傳送表單通知），不會用於廣告，不會轉售，也不會用來開發、改進或訓練通用的 AI 或機器學習模型；除非為提供功能、遵守法律或經你明確同意，任何人都不會讀取這些資料。</p>
+
+    <h2>5. 刪除資料</h2>
+    <ul>
+      <li>在側欄按「停用」會移除自動傳送的觸發條件。</li>
+      <li>到 Google 帳戶的「<a href="https://myaccount.google.com/connections" rel="noopener">第三方應用程式和服務</a>」移除本外掛的存取權，並在表單的「外掛程式」選單解除安裝，本外掛就無法再讀取任何資料。</li>
+      <li>已經傳到 LINE 的訊息，可在 LINE 聊天室中自行刪除。</li>
+    </ul>
+
+    <h2>6. 兒童</h2>
+    <p>本外掛提供給管理 Google 表單的人使用，不針對 13 歲以下兒童。</p>
+
+    <h2>7. 政策變更</h2>
+    <p>政策如有變更，會更新本頁並修改上方的生效日期。重大變更會在外掛側欄提示。</p>
+
+    <h2>8. 聯絡我們</h2>
+    <p>任何隱私問題，請寄信到 <a href="mailto:lanchingggwork@gmail.com">lanchingggwork@gmail.com</a>。</p>
+
+    <hr style="border:0;border-top:1px solid var(--line);margin:40px 0">
+    <h2 lang="en">Summary in English</h2>
+    <p lang="en">Form Alerts for LINE is a Google Forms add-on that sends new form responses to a LINE account or group chosen by the user. It runs entirely inside the user's Google account; the developer operates no servers and never receives form data. Settings (including the LINE access token) are stored in the user's Apps Script User Properties. Response text is sent only to the LINE Messaging API using the user's own token; license keys are sent only to Gumroad for verification. Data obtained from Google APIs is used solely to provide this user-facing feature and complies with the Google API Services User Data Policy, including the Limited Use requirements. It is never sold, used for advertising, or used to train AI/ML models. Contact: lanchingggwork@gmail.com.</p>
+  </div>
+</main>
+
+<footer><div class="wrap"><div><a href="./">首頁</a><a href="terms.html">使用條款</a><a href="support.html">客服</a></div><div>© 2026 藍晴</div></div></footer>
+</body>
+</html>
